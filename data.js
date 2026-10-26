@@ -2,7 +2,7 @@
    SOKUNRITH LAB — SITE CONTENT
    Edit with admin.html, or edit this file directly on GitHub.
    Dates use the format YYYY-MM-DD.
-   Last updated: 2026-10-02
+   Last updated: 2026-10-26
    ============================================================ */
 window.LAB_DATA = {
   "profile": {
@@ -115,7 +115,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Technical Professional Learning Programme on Training of Trainer (ToT) on Strengthening Teachers’ Psychological Well-Being to Support Professional Performance and Resilience",
-      "status": "Ongoing",
+      "status": "Completed",
       "period": "September 17-October 21, 2026",
       "role": "Project Leader",
       "funder": "The Directorate of Secondary Education and Special Education Teachers, The Directorate General of Teachers, Education Personnel, and Teacher Education, Ministry of Primary and Secondary Education",
@@ -125,7 +125,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Microcredential Program: Teacher Training Program in Inclusive Education",
-      "status": "Ongoing",
+      "status": "Completed",
       "period": "August 21-October 20, 2026",
       "role": "Project Leader",
       "funder": "The Directorate of Secondary Education and Special Education Teachers, The Directorate General of Teachers, Education Personnel, and Teacher Education, Ministry of Primary and Secondary Education",
