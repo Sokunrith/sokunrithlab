@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Website editor – CEII</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header>
+  <h1>Website editor</h1>
+  <p id="state" role="status">No changes yet</p>
+  <div class="acts">
+    <button class="btn btn-outline" id="undo" disabled>Undo</button>
+    <button class="btn btn-outline" id="download">Download content</button>
+    <button class="btn btn-main" id="publish">Publish</button>
+  </div>
+</header>
+<div id="msg" role="alert" hidden></div>
+<div class="cols">
+  <nav id="tabs" aria-label="Parts of the website"></nav>
+  <main id="form"></main>
+  <section id="side" aria-label="Preview">
+    <div class="bar"><strong>Preview</strong><button class="link" id="phone" aria-pressed="false">Phone size</button></div>
+    <div id="frame"><iframe id="view" title="Website preview" src="index.html"></iframe></div>
+  </section>
+</div>
+<dialog id="connect">
+  <form method="dialog">
+    <h2>Connect to GitHub</h2>
+    <p>The editor needs your key (a GitHub token) to publish. It is sent only to GitHub. Never share it.</p>
+    <ol>
+      <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Open the new token page on GitHub</a>.</li>
+      <li>Under Repository access, choose <b>Only select repositories</b> and pick this website's repository.</li>
+      <li>Under Permissions, add <b>Contents</b> and set it to <b>Read and write</b>.</li>
+      <li>Press <b>Generate token</b>, copy it and paste it below.</li>
+    </ol>
+    <div class="two"><label class="field" for="g-owner">GitHub username<input id="g-owner" autocomplete="off"></label><label class="field" for="g-repo">Repository name<input id="g-repo" autocomplete="off"></label></div>
+    <div class="two"><label class="field" for="g-branch">Branch<input id="g-branch" value="main" autocomplete="off"></label><label class="field" for="g-folder">Folder (blank if none)<input id="g-folder" autocomplete="off"></label></div>
+    <label class="field" for="g-token">Token<input id="g-token" type="password" autocomplete="off"></label>
+    <label class="check" for="g-keep"><input id="g-keep" type="checkbox"> Remember on this computer</label>
+    <p id="g-err" role="alert"></p>
+    <div class="acts"><button class="btn btn-main" id="g-go" type="button">Connect</button><button class="btn btn-outline" value="cancel">Cancel</button><button class="link" type="button" id="g-forget">Forget saved token</button></div>
+  </form>
+</dialog>
+<script src="content.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
